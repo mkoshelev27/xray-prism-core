@@ -1,0 +1,25 @@
+{
+  "log": {
+    "loglevel": "debug"
+  },
+  "inbounds": [{
+    "port": 10001,
+    "listen": "127.0.0.1",
+    "protocol": "vless",
+    "settings": {
+      "clients": [{"id": "b831381d-6324-4d53-ad4f-8cda48b30811"}],
+      "decryption": "none"
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "dest": "vk.com:443",
+        "serverNames": ["vk.com", "sberbank.ru", "ya.ru"],
+        "privateKey": "kGyAfw7obLaRqBkhm3URZV3NiTqo4CxpeQ0SMRTQRmQ",
+        "shortIds": ["12345678"]
+      }
+    }
+  }],
+  "outbounds": [{"protocol": "freedom"}]
+}
